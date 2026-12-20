@@ -2,24 +2,24 @@
 
 print("AKILLI GUVENLIK KAPISI")
 
-rol = input("Rolünüzü giriniz: ")
+rol = input("Rolünüzü giriniz")
 rol = rol.lower()
 
 if rol == "yonetici":
-    print("Erisim izni verildi.")
-    print("Hos Geldiniz Sayin Yonetici.")
+    print("Erisim izni verildi")
+    print("Hos Geldiniz Sayin Yonetici")
 
 elif rol == "personel":
-    guvenlik = int(input("Guvenlik derecenizi giriniz: "))
+    guvenlik = int(input("Guvenlik derecenizi giriniz"))
 
     if guvenlik >= 3:
-        print("Erisim izni verildi.")
-        print("Laboratuvar alanina hos geldiniz.")
+        print("Erisim izni verildi")
+        print("Laboratuvar alanina hos geldiniz")
 
     else:
-        print("Erisim engellendi.")
-        print("Yetersiz guvenlik derecesi.")
+        print("Erisim engellendi")
+        print("Yetersiz guvenlik derecesi")
 
 else:
-    print("Hatali rol tanimlamasi!")
-    print("Guvenlik protokolu devreye girdi.")
+    print("Hatali rol tanimlamasi")
+    print("Guvenlik protokolu devreye girdi")
